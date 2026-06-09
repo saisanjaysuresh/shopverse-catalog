@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review items in your shopping cart. Add discount coupons, adjust product quantities, and proceed to secure checkout.">
+  <title>Shopping Cart | Shopverse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+
+  <!-- Header / Navigation Bar -->
+  <header class="header" id="main-header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html" id="nav-logo">
+        <span>Shop</span>verse
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu-links">
+        <a class="nav-link" href="index.html" id="nav-link-home">Home</a>
+        <a class="nav-link" href="products.html" id="nav-link-products">Products</a>
+        <a class="nav-link active" href="cart.html" id="nav-link-cart">Cart</a>
+        <a class="nav-link" href="about.html" id="nav-link-about">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button class="icon-btn theme-toggle" id="theme-toggle-btn" aria-label="Toggle dark/light theme" title="Switch Theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Shopping Cart Icon Link -->
+        <a class="icon-btn cart-icon-wrapper" href="cart.html" id="cart-nav-btn" aria-label="View shopping cart" title="Shopping Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-count" id="cart-badge-count">0</span>
+        </a>
+
+        <!-- Hamburger Navigation Menu button -->
+        <button class="hamburger" id="mobile-hamburger" aria-label="Toggle mobile navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cart Page Layout Grid -->
+  <main class="container">
+    <header class="section-header" style="text-align: left; margin-top: 40px; margin-bottom: 20px;">
+      <h1 style="font-size: 2.5rem; margin-bottom: 8px;">Shopping Cart</h1>
+      <p>Review your selected products and checkout securely</p>
+    </header>
+
+    <div class="cart-layout-grid">
+      <!-- Items Container (Injected via JS) -->
+      <section class="cart-items-panel" id="cart-items-container">
+        <!-- Rendered dynamically by script.js initCart() -->
+      </section>
+
+      <!-- Order Summary Card (Injected/Updated via JS) -->
+      <aside class="order-summary-card" id="order-summary-panel">
+        <!-- Rendered dynamically by script.js initCart() -->
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="logo" href="index.html" style="margin-bottom: 20px;">
+            <span>Shop</span>verse
+          </a>
+          <p>Delivering high-end products, responsive architecture designs, and secure commerce integrations.</p>
+          <div class="social-links">
+            <a class="icon-btn" href="#" aria-label="Facebook">FB</a>
+            <a class="icon-btn" href="#" aria-label="Twitter">TW</a>
+            <a class="icon-btn" href="#" aria-label="Instagram">IG</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Catalogue</h4>
+          <div class="footer-links">
+            <a href="products.html">Electronics</a>
+            <a href="products.html">Jewelry</a>
+            <a href="products.html">Men's Wear</a>
+            <a href="products.html">Women's Wear</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <div class="footer-links">
+            <a href="about.html">Shipping Guidelines</a>
+            <a href="about.html">FAQ & Answers</a>
+            <a href="about.html">Return Policies</a>
+            <a href="#">Support Contact</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <div class="footer-links">
+            <a href="about.html">About Team</a>
+            <a href="about.html">Our Values</a>
+            <a href="#">Careers Portal</a>
+            <a href="#">Security Terms</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Shopverse Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

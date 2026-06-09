@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Explore Shopverse, the premier catalog for high-fidelity electronics, designer jewelry, and seasonal wardrobe essentials. Enjoy free shipping on orders over $100.">
+  <title>Shopverse | Premium E-Commerce Catalog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="home">
+
+  <!-- Header / Navigation Bar -->
+  <header class="header" id="main-header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html" id="nav-logo">
+        <span>Shop</span>verse
+      </a>
+
+      <nav class="nav-menu" id="nav-menu-links">
+        <a class="nav-link active" href="index.html" id="nav-link-home">Home</a>
+        <a class="nav-link" href="products.html" id="nav-link-products">Products</a>
+        <a class="nav-link" href="cart.html" id="nav-link-cart">Cart</a>
+        <a class="nav-link" href="about.html" id="nav-link-about">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button class="icon-btn theme-toggle" id="theme-toggle-btn" aria-label="Toggle dark/light theme"
+          title="Switch Theme">
+          <!-- Sun Icon SVG -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon SVG -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Shopping Cart Icon Link -->
+        <a class="icon-btn cart-icon-wrapper" href="cart.html" id="cart-nav-btn" aria-label="View shopping cart"
+          title="Shopping Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-count" id="cart-badge-count">0</span>
+        </a>
+
+        <!-- Hamburger Navigation Menu button -->
+        <button class="hamburger" id="mobile-hamburger" aria-label="Toggle mobile navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner Section -->
+  <main>
+    <section class="hero-section container" id="landing-hero">
+      <div class="hero-content">
+        <h1>The Premium Catalog for Your <span class="gradient-text">Modern Lifestyle</span></h1>
+        <p>Explore curated high-fidelity electronics, designer jewelry, and seasonal wardrobe essentials. Crafted with
+          precision, designed for absolute comfort.</p>
+        <div style="display: flex; gap: 16px;">
+          <a class="btn btn-primary" href="products.html" id="hero-cta-btn">Explore Catalog 🚀</a>
+          <a class="btn btn-secondary" href="about.html" id="hero-learn-btn">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-image-container">
+        <div class="hero-glow-bg"></div>
+        <img class="hero-image"
+          src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800&auto=format&fit=crop&q=80"
+          alt="Shopverse Premium Products Collection Grid">
+      </div>
+    </section>
+
+    <!-- Categories Cards Showcase -->
+    <section class="home-categories" id="home-categories-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Shop by Category</h2>
+          <p>Browse through our structured product collections</p>
+        </div>
+        <div class="category-grid">
+          <!-- Electronics Card -->
+          <a class="category-card" href="products.html" id="cat-card-electronics">
+            <img class="category-img"
+              src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=500&auto=format&fit=crop&q=80"
+              alt="Electronics category cover">
+            <div class="category-info">
+              <h3>Electronics</h3>
+              <span class="category-link">Explore →</span>
+            </div>
+          </a>
+          <!-- Jewelery Card -->
+          <a class="category-card" href="products.html" id="cat-card-jewelery">
+            <img class="category-img"
+              src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=500&auto=format&fit=crop&q=80"
+              alt="Jewelry category cover">
+            <div class="category-info">
+              <h3>Jewelry</h3>
+              <span class="category-link">Explore →</span>
+            </div>
+          </a>
+          <!-- Men's Clothing Card -->
+          <a class="category-card" href="products.html" id="cat-card-mens">
+            <img class="category-img"
+              src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500&auto=format&fit=crop&q=80"
+              alt="Men's clothing category cover">
+            <div class="category-info">
+              <h3>Men's Clothing</h3>
+              <span class="category-link">Explore →</span>
+            </div>
+          </a>
+          <!-- Women's Clothing Card -->
+          <a class="category-card" href="products.html" id="cat-card-womens">
+            <img class="category-img"
+              src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&auto=format&fit=crop&q=80"
+              alt="Women's clothing category cover">
+            <div class="category-info">
+              <h3>Women's Clothing</h3>
+              <span class="category-link">Explore →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Picks Products Grid -->
+    <section class="featured-products-section container" id="featured-products-section">
+      <div class="section-header">
+        <h2>Today's Featured Picks</h2>
+        <p>Explore some of our highest-rated customer favorites</p>
+      </div>
+      <div class="product-grid" id="featured-products-grid">
+        <!-- Injected via JavaScript AppStore.initHome() -->
+      </div>
+    </section>
+
+    <!-- Newsletter Block -->
+    <section class="newsletter-section" id="newsletter-signup-section">
+      <div class="container">
+        <div class="newsletter-box">
+          <h3>Stay in the Loop</h3>
+          <p>Subscribe to receive early-bird catalogs, promo discount updates, and new arrivals direct to your inbox.
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input placeholder="Enter your email address" type="email" required
+              aria-label="Email address for newsletter">
+            <button type="submit" id="newsletter-submit-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="logo" href="index.html" style="margin-bottom: 20px;">
+            <span>Shop</span>verse
+          </a>
+          <p>Delivering high-end products, responsive architecture designs, and secure commerce integrations.</p>
+          <div class="social-links">
+            <a class="icon-btn" href="#" aria-label="Facebook">FB</a>
+            <a class="icon-btn" href="#" aria-label="Twitter">TW</a>
+            <a class="icon-btn" href="#" aria-label="Instagram">IG</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Catalogue</h4>
+          <div class="footer-links">
+            <a href="products.html">Electronics</a>
+            <a href="products.html">Jewelry</a>
+            <a href="products.html">Men's Wear</a>
+            <a href="products.html">Women's Wear</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <div class="footer-links">
+            <a href="about.html">Shipping Guidelines</a>
+            <a href="about.html">FAQ & Answers</a>
+            <a href="about.html">Return Policies</a>
+            <a href="#">Support Contact</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <div class="footer-links">
+            <a href="about.html">About Team</a>
+            <a href="about.html">Our Values</a>
+            <a href="#">Careers Portal</a>
+            <a href="#">Security Terms</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Shopverse Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
